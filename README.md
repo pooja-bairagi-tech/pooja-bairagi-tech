@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Pooja Bairagi 👋
 
-<!--
-**pooja-bairagi-tech/pooja-bairagi-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Graduate | Aspiring IT Professional
 
-Here are some ideas to get you started:
+I'm passionate about software development, data analytics, and building practical technology solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 BE in Computer Science and Engineering
+- 💻 Working with Python, SQL, Django, HTML, CSS and JavaScript
+- 📊 Learning Data Analytics with Excel and Power BI
+- 🗄️ Built an end-to-end SQL Data Warehouse project
+- 🚀 Currently developing projects to strengthen my technical skills
+
+### 🛠️ Technical Skills
+
+- **Languages:** Python, SQL, JavaScript
+- **Backend:** Django
+- **Frontend:** HTML, CSS
+- **Database:** Microsoft SQL Server
+- **Analytics:** Excel, Power BI
+- **Tools:** Git, GitHub
+
+### 📌 Featured Project
+
+**SQL Data Warehouse Project**
+
+Building a modern data warehouse using SQL Server, including ETL processes, data modeling, data cleansing and analytics.
+
+### 🔗 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/pooja-bairagi/
+- GitHub: https://github.com/pooja-bairagi-tech
